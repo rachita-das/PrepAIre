@@ -1,0 +1,47 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Login - PrepAIre</title>
+  <link rel="stylesheet" href="login-style.css">
+</head>
+<body>
+  <div class="login-container">
+    <div class="login-box">
+      <h1>Login</h1>
+      <form id="loginForm">
+        <div class="input-group">
+          <label>Email</label>
+          <input id="email" type="email" required />
+        </div>
+        <div class="input-group">
+          <label>Password</label>
+          <input id="password" type="password" required />
+        </div>
+        <button class="login-btn" type="submit">Login</button>
+      </form>
+      <p class="note">No account? <a href="signup.html">Sign up</a></p>
+    </div>
+  </div>
+
+  <script src="auth/auth.js"></script>
+  <script>
+    const form = document.getElementById('loginForm');
+    form.addEventListener('submit', e => {
+      e.preventDefault();
+      const email = document.getElementById('email').value.trim();
+      const password = document.getElementById('password').value.trim();
+      try {
+        PrepAuth.signin({ email, password });
+        // Redirect to home or the page you want
+        window.location.href = 'index.html' || 'interview.html';
+      } catch (err) {
+        alert(err.message);
+      }
+    });
+
+    // if already logged in, redirect
+    if (PrepAuth.isAuthenticated()) window.location.href = 'index.html' || 'interview.html';
+  </script>
+</body>
+</html>

@@ -1,0 +1,806 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PrepAIre - Your AI Partner for Job Success</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="overlay"></div>
+  <header>
+     <img src="PrepAIre logo.png" alt="PrepAIre Logo" class="logo">
+    <h1>Prep<span class="ai">AI</span>re</h1>
+    <p class="tagline">Your AI Partner for Job Success</p>
+  </header>
+ 
+    <main class="home">
+    <button onclick="scrollToSection('resume')">AI Resume Analyzer</button>
+    <button onclick="scrollToSection('interview')">AI Mock Interview</button>
+  </main>
+
+  <!-- 🚀 How It Works Section -->
+<section id="how-it-works">
+  <h2>How It Works</h2>
+  <p class="section-subtitle">Your journey to interview success in 3 simple steps</p>
+  
+  <div class="steps-container">
+    
+    <!-- Step 1 -->
+    <div class="step-card">
+      <div class="step-icon">
+        <svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+          <polyline points="14 2 14 8 20 8"></polyline>
+          <line x1="16" y1="13" x2="8" y2="13"></line>
+          <line x1="16" y1="17" x2="8" y2="17"></line>
+          <polyline points="10 9 9 9 8 9"></polyline>
+        </svg>
+        <div class="step-number">1</div>
+      </div>
+      <h3>Upload Your Resume</h3>
+      <p>Simply upload your resume in PDF, DOC, or DOCX format, or paste the text directly. Our AI will instantly begin analyzing your content.</p>
+      <div class="step-features">
+        <span class="feature-tag">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polyline points="20 6 9 17 4 12"></polyline>
+          </svg>
+          Multiple formats supported
+        </span>
+        <span class="feature-tag">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polyline points="20 6 9 17 4 12"></polyline>
+          </svg>
+          Instant analysis
+        </span>
+      </div>
+    </div>
+
+    <!-- Step 2 -->
+    <div class="step-card">
+      <div class="step-icon">
+        <svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+          <circle cx="9" cy="7" r="4"></circle>
+          <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+          <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+        </svg>
+        <div class="step-number">2</div>
+      </div>
+      <h3>Get AI Analysis</h3>
+      <p>Our advanced AI examines your resume for strengths, weaknesses, and improvement areas. Receive detailed feedback on content, formatting, and keywords.</p>
+      <div class="step-features">
+        <span class="feature-tag">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polyline points="20 6 9 17 4 12"></polyline>
+          </svg>
+          Comprehensive feedback
+        </span>
+        <span class="feature-tag">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polyline points="20 6 9 17 4 12"></polyline>
+          </svg>
+          ATS optimization tips
+        </span>
+      </div>
+    </div>
+
+    <!-- Step 3 -->
+    <div class="step-card">
+      <div class="step-icon">
+        <svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"></path>
+          <path d="M19 10v2a7 7 0 0 1-14 0v-2"></path>
+          <line x1="12" y1="19" x2="12" y2="23"></line>
+          <line x1="8" y1="23" x2="16" y2="23"></line>
+        </svg>
+        <div class="step-number">3</div>
+      </div>
+      <h3>Practice Mock Interview</h3>
+      <p>Face our AI interviewer in a realistic mock interview session. Get personalized questions based on your resume and receive instant feedback on your responses.</p>
+      <div class="step-features">
+        <span class="feature-tag">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polyline points="20 6 9 17 4 12"></polyline>
+          </svg>
+          Real-time questions
+        </span>
+        <span class="feature-tag">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polyline points="20 6 9 17 4 12"></polyline>
+          </svg>
+          Voice & text support
+        </span>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Bonus Section -->
+  <div class="bonus-section">
+    <div class="bonus-icon">
+      <svg width="50" height="50" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2">
+        <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+        <path d="M2 17l10 5 10-5"></path>
+        <path d="M2 12l10 5 10-5"></path>
+      </svg>
+    </div>
+    <div class="bonus-content">
+      <h3>📊 Bonus: Get Your Performance Scorecard</h3>
+      <p>After completing both the resume analysis and mock interview, receive a comprehensive performance scorecard with personalized tips, strengths analysis, and actionable improvement strategies to ace your next interview!</p>
+    </div>
+  </div>
+
+  <!-- Call to Action -->
+  <div class="cta-box">
+    <h3>Ready to Transform Your Interview Game?</h3>
+    <p>Join thousands of job seekers who have improved their interview skills with PrepAIre</p>
+    <button onclick="scrollToSection('resume')" class="cta-button">
+      Get Started Now
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <line x1="5" y1="12" x2="19" y2="12"></line>
+        <polyline points="12 5 19 12 12 19"></polyline>
+      </svg>
+    </button>
+  </div>
+
+</section>
+
+<!-- 📄 Resume Analyzer Section -->
+<section id="resume">
+  <h2>AI Resume Analyzer</h2>
+  
+  <!-- Company & Position Selection (NEW) -->
+  <div class="selection-container">
+    <div class="selection-card">
+      <h3>
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+          <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+        </svg>
+        Select Your Target Company & Position
+      </h3>
+      <p class="selection-subtitle">We'll analyze your resume and conduct interviews based on the company's specific criteria</p>
+      
+      <div class="selection-grid">
+        
+        <!-- Company Selection -->
+        <div class="selection-group">
+          <label for="companySelect">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+            </svg>
+            Target Company
+          </label>
+          <select id="companySelect" required>
+            <option value="">Choose a company...</option>
+            <optgroup label="Tech Giants">
+              <option value="google">Google</option>
+              <option value="microsoft">Microsoft</option>
+              <option value="amazon">Amazon</option>
+              <option value="apple">Apple</option>
+              <option value="meta">Meta (Facebook)</option>
+            </optgroup>
+            <optgroup label="Tech Companies">
+              <option value="netflix">Netflix</option>
+              <option value="tesla">Tesla</option>
+              <option value="adobe">Adobe</option>
+              <option value="salesforce">Salesforce</option>
+              <option value="oracle">Oracle</option>
+              <option value="ibm">IBM</option>
+              <option value="intel">Intel</option>
+            </optgroup>
+            <optgroup label="Finance & Consulting">
+              <option value="jpmorgan">JP Morgan Chase</option>
+              <option value="goldmansachs">Goldman Sachs</option>
+              <option value="mckinsey">McKinsey & Company</option>
+              <option value="deloitte">Deloitte</option>
+              <option value="accenture">Accenture</option>
+            </optgroup>
+            <optgroup label="Indian Companies">
+              <option value="tcs">TCS (Tata Consultancy Services)</option>
+              <option value="infosys">Infosys</option>
+              <option value="wipro">Wipro</option>
+              <option value="hcl">HCL Technologies</option>
+              <option value="techmahindra">Tech Mahindra</option>
+            </optgroup>
+            <optgroup label="Startups">
+              <option value="uber">Uber</option>
+              <option value="airbnb">Airbnb</option>
+              <option value="spotify">Spotify</option>
+              <option value="stripe">Stripe</option>
+            </optgroup>
+            <optgroup label="Other">
+              <option value="other">Other Company</option>
+            </optgroup>
+          </select>
+        </div>
+
+        <!-- Position Selection -->
+        <div class="selection-group">
+          <label for="positionSelect">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+              <circle cx="12" cy="7" r="4"></circle>
+            </svg>
+            Desired Position
+          </label>
+          <select id="positionSelect" required>
+            <option value="">Choose a position...</option>
+            <optgroup label="Software Engineering">
+              <option value="sde1">Software Development Engineer I (SDE-1)</option>
+              <option value="sde2">Software Development Engineer II (SDE-2)</option>
+              <option value="sde3">Senior Software Engineer (SDE-3)</option>
+              <option value="fullstack">Full Stack Developer</option>
+              <option value="frontend">Frontend Developer</option>
+              <option value="backend">Backend Developer</option>
+              <option value="mobile">Mobile App Developer</option>
+            </optgroup>
+            <optgroup label="Data & AI">
+              <option value="datascientist">Data Scientist</option>
+              <option value="dataanalyst">Data Analyst</option>
+              <option value="mlengineer">Machine Learning Engineer</option>
+              <option value="aiengineer">AI Engineer</option>
+            </optgroup>
+            <optgroup label="DevOps & Cloud">
+              <option value="devops">DevOps Engineer</option>
+              <option value="cloudarchitect">Cloud Architect</option>
+              <option value="sre">Site Reliability Engineer (SRE)</option>
+            </optgroup>
+            <optgroup label="Design & Product">
+              <option value="uiux">UI/UX Designer</option>
+              <option value="productmanager">Product Manager</option>
+              <option value="productdesigner">Product Designer</option>
+            </optgroup>
+            <optgroup label="Management & Leadership">
+              <option value="technicallead">Technical Lead</option>
+              <option value="engineeringmanager">Engineering Manager</option>
+              <option value="projectmanager">Project Manager</option>
+            </optgroup>
+            <optgroup label="Security & QA">
+              <option value="security">Security Engineer</option>
+              <option value="qaengineer">QA Engineer</option>
+              <option value="testautomation">Test Automation Engineer</option>
+            </optgroup>
+            <optgroup label="Other Roles">
+              <option value="consultant">Consultant</option>
+              <option value="analyst">Business Analyst</option>
+              <option value="intern">Intern</option>
+              <option value="other">Other Position</option>
+            </optgroup>
+          </select>
+        </div>
+
+      </div>
+
+      <!-- Custom Input Fields (Hidden by default) -->
+      <div id="customInputs" class="custom-inputs" style="display: none;">
+        <div class="selection-group">
+          <label for="customCompany">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"></path>
+              <path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"></path>
+            </svg>
+            Enter Company Name
+          </label>
+          <input type="text" id="customCompany" placeholder="e.g., Startup XYZ">
+        </div>
+        <div class="selection-group">
+          <label for="customPosition">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"></path>
+              <path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"></path>
+            </svg>
+            Enter Position Title
+          </label>
+          <input type="text" id="customPosition" placeholder="e.g., Senior Developer">
+        </div>
+      </div>
+
+      <!-- Selected Info Display -->
+      <div id="selectedInfo" class="selected-info" style="display: none;">
+        <div class="info-badge">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+            <polyline points="22 4 12 14.01 9 11.01"></polyline>
+          </svg>
+          <span>Analyzing for: <strong id="displayCompany">-</strong> | <strong id="displayPosition">-</strong></span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- File Upload Area (Existing) -->
+  <div class="upload-container">
+    <input type="file" id="resumeFile" accept=".pdf,.doc,.docx,.txt" style="display: none;">
+    <div class="upload-box" id="uploadBox">
+      <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+        <polyline points="17 8 12 3 7 8"></polyline>
+        <line x1="12" y1="3" x2="12" y2="15"></line>
+      </svg>
+      <p>Click to upload or drag and drop</p>
+      <p class="file-types">PDF, DOC, DOCX, TXT (Max 10MB)</p>
+    </div>
+    <div id="fileName" class="file-name"></div>
+  </div>
+  
+  <!-- OR Divider -->
+  <div class="divider">
+    <span>OR</span>
+  </div>
+  
+  <!-- Text Input Area -->
+  <textarea id="resumeText" placeholder="Paste your resume text here..."></textarea>
+  
+  <button id="analyze">Analyze Resume</button>
+  <div id="resultBox"></div>
+</section>
+
+
+  <!-- 🎤 Mock Interview Section -->
+<section id="interview">
+  <h2>AI Mock Interview</h2>
+  
+  <!-- Status Messages -->
+  <div id="interviewStatus" class="interview-status">
+    <div class="status-card">
+      <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M9 11l3 3L22 4"></path>
+        <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path>
+      </svg>
+      <h3>Analyze Your Resume First</h3>
+      <p>Upload and analyze your resume in the section above to unlock the AI Mock Interview.</p>
+    </div>
+  </div>
+
+  <!-- Interview Ready State (Hidden by default) -->
+  <div id="interviewReady" class="interview-ready" style="display: none;">
+    <div class="ready-card">
+      <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2">
+        <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+        <polyline points="22 4 12 14.01 9 11.01"></polyline>
+      </svg>
+      <h3>Resume Analysis Complete!</h3>
+      <p class="analysis-summary" id="analysisSummary">
+        We've analyzed your resume and prepared personalized interview questions based on your experience and skills.
+      </p>
+      
+      <div class="interview-details">
+        <div class="detail-item">
+          <span class="label">Position:</span>
+          <span class="value" id="detectedPosition">Software Developer</span>
+        </div>
+        <div class="detail-item">
+          <span class="label">Experience Level:</span>
+          <span class="value" id="detectedLevel">Mid-Level</span>
+        </div>
+        <div class="detail-item">
+          <span class="label">Key Skills:</span>
+          <span class="value" id="detectedSkills">JavaScript, React, Node.js</span>
+        </div>
+        <div class="detail-item">
+          <span class="label">Interview Duration:</span>
+          <span class="value">15-20 minutes</span>
+        </div>
+      </div>
+
+      <button id="startInterview" class="start-interview-btn">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="12" cy="12" r="10"></circle>
+          <polygon points="10 8 16 12 10 16 10 8"></polygon>
+        </svg>
+        Start Mock Interview
+      </button>
+    </div>
+  </div>
+</section>
+
+  <!-- 📊 Performance Scorecard Section -->
+<section id="scorecard">
+  <h2>Performance Scorecard</h2>
+  
+  <!-- Scorecard Status (Show when no data available) -->
+  <div id="scorecardStatus" class="scorecard-status">
+    <div class="status-card">
+      <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+        <polyline points="14 2 14 8 20 8"></polyline>
+        <line x1="16" y1="13" x2="8" y2="13"></line>
+        <line x1="16" y1="17" x2="8" y2="17"></line>
+        <polyline points="10 9 9 9 8 9"></polyline>
+      </svg>
+      <h3>Complete Your Assessment</h3>
+      <p>Your performance scorecard will appear here after you complete both the resume analysis and mock interview.</p>
+      <div class="checklist">
+        <div class="checklist-item">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#94a3b8" stroke-width="2">
+            <circle cx="12" cy="12" r="10"></circle>
+          </svg>
+          <span>Upload & Analyze Resume</span>
+        </div>
+        <div class="checklist-item">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#94a3b8" stroke-width="2">
+            <circle cx="12" cy="12" r="10"></circle>
+          </svg>
+          <span>Complete Mock Interview</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scorecard Ready State (Hidden by default) -->
+
+  <div id="scorecardReady" class="scorecard-ready" style="display: none;">
+    <div class="scorecard-container">
+      
+      <!-- Overall Score Header -->
+      <div class="overall-score">
+        <div class="score-circle">
+          <svg width="200" height="200" viewBox="0 0 200 200">
+            <circle cx="100" cy="100" r="90" fill="none" stroke="rgba(59, 130, 246, 0.2)" stroke-width="12"></circle>
+            <circle cx="100" cy="100" r="90" fill="none" stroke="url(#scoreGradient)" stroke-width="12" 
+                    stroke-dasharray="565.48" stroke-dashoffset="141.37" 
+                    transform="rotate(-90 100 100)" stroke-linecap="round"></circle>
+            <defs>
+              <linearGradient id="scoreGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" style="stop-color:#3b82f6;stop-opacity:1" />
+                <stop offset="100%" style="stop-color:#10b981;stop-opacity:1" />
+              </linearGradient>
+            </defs>
+          </svg>
+          <div class="score-value">
+            <span class="score-number">85</span>
+            <span class="score-label">Overall Score</span>
+          </div>
+        </div>
+        <div class="score-summary">
+          <h3>Excellent Performance! 🎉</h3>
+          <p>You've demonstrated strong skills and potential. Here's your detailed breakdown.</p>
+        </div>
+      </div>
+
+      <!-- Performance Metrics Grid -->
+      <div class="metrics-grid">
+        
+        <!-- Resume Quality -->
+        <div class="metric-card">
+          <div class="metric-header">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#3b82f6" stroke-width="2">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+              <polyline points="14 2 14 8 20 8"></polyline>
+            </svg>
+            <h4>Resume Quality</h4>
+          </div>
+          <div class="metric-score">
+            <div class="score-bar">
+              <div class="score-fill" style="width: 82%;"></div>
+            </div>
+            <span class="score-percent">82%</span>
+          </div>
+          <p class="metric-description">Well-structured with clear accomplishments</p>
+        </div>
+
+        <!-- Communication Skills -->
+        <div class="metric-card">
+          <div class="metric-header">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2">
+              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+            </svg>
+            <h4>Communication</h4>
+          </div>
+          <div class="metric-score">
+            <div class="score-bar">
+              <div class="score-fill" style="width: 88%;"></div>
+            </div>
+            <span class="score-percent">88%</span>
+          </div>
+          <p class="metric-description">Clear and articulate responses</p>
+        </div>
+
+        <!-- Technical Knowledge -->
+        <div class="metric-card">
+          <div class="metric-header">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#8b5cf6" stroke-width="2">
+              <polyline points="16 18 22 12 16 6"></polyline>
+              <polyline points="8 6 2 12 8 18"></polyline>
+            </svg>
+            <h4>Technical Knowledge</h4>
+          </div>
+          <div class="metric-score">
+            <div class="score-bar">
+              <div class="score-fill" style="width: 80%;"></div>
+            </div>
+            <span class="score-percent">80%</span>
+          </div>
+          <p class="metric-description">Strong foundation with room to grow</p>
+        </div>
+
+        <!-- Problem Solving -->
+        <div class="metric-card">
+          <div class="metric-header">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#f59e0b" stroke-width="2">
+              <circle cx="12" cy="12" r="10"></circle>
+              <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path>
+              <line x1="12" y1="17" x2="12.01" y2="17"></line>
+            </svg>
+            <h4>Problem Solving</h4>
+          </div>
+          <div class="metric-score">
+            <div class="score-bar">
+              <div class="score-fill" style="width: 85%;"></div>
+            </div>
+            <span class="score-percent">85%</span>
+          </div>
+          <p class="metric-description">Logical approach to challenges</p>
+        </div>
+
+        <!-- Confidence Level -->
+        <div class="metric-card">
+          <div class="metric-header">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#ec4899" stroke-width="2">
+              <path d="M22 12h-4l-3 9L9 3l-3 9H2"></path>
+            </svg>
+            <h4>Confidence Level</h4>
+          </div>
+          <div class="metric-score">
+            <div class="score-bar">
+              <div class="score-fill" style="width: 78%;"></div>
+            </div>
+            <span class="score-percent">78%</span>
+          </div>
+          <p class="metric-description">Good self-assurance in responses</p>
+        </div>
+
+        <!-- Professionalism -->
+        <div class="metric-card">
+          <div class="metric-header">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#06b6d4" stroke-width="2">
+              <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+              <circle cx="12" cy="7" r="4"></circle>
+            </svg>
+            <h4>Professionalism</h4>
+          </div>
+          <div class="metric-score">
+            <div class="score-bar">
+              <div class="score-fill" style="width: 90%;"></div>
+            </div>
+            <span class="score-percent">90%</span>
+          </div>
+          <p class="metric-description">Excellent professional demeanor</p>
+        </div>
+
+      </div>
+
+      <!-- Strengths and Areas for Improvement -->
+      <div class="feedback-section">
+        <div class="feedback-column strengths">
+          <div class="feedback-header">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2">
+              <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+              <polyline points="22 4 12 14.01 9 11.01"></polyline>
+            </svg>
+            <h3>Key Strengths</h3>
+          </div>
+          <ul class="feedback-list">
+            <li>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              <span>Clear and concise communication style</span>
+            </li>
+            <li>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              <span>Strong technical foundation and knowledge</span>
+            </li>
+            <li>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              <span>Well-organized resume with quantified achievements</span>
+            </li>
+            <li>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              <span>Professional presentation and demeanor</span>
+            </li>
+            <li>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              <span>Good problem-solving approach</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="feedback-column improvements">
+          <div class="feedback-header">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#f59e0b" stroke-width="2">
+              <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+            </svg>
+            <h3>Areas for Improvement</h3>
+          </div>
+          <ul class="feedback-list">
+            <li>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#f59e0b" stroke-width="2">
+                <line x1="12" y1="5" x2="12" y2="19"></line>
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+              </svg>
+              <span>Add more specific examples from past experiences</span>
+            </li>
+            <li>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#f59e0b" stroke-width="2">
+                <line x1="12" y1="5" x2="12" y2="19"></line>
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+              </svg>
+              <span>Work on reducing filler words during responses</span>
+            </li>
+            <li>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#f59e0b" stroke-width="2">
+                <line x1="12" y1="5" x2="12" y2="19"></line>
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+              </svg>
+              <span>Include more metrics and data in your resume</span>
+            </li>
+            <li>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#f59e0b" stroke-width="2">
+                <line x1="12" y1="5" x2="12" y2="19"></line>
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+              </svg>
+              <span>Practice storytelling using the STAR method</span>
+            </li>
+            <li>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#f59e0b" stroke-width="2">
+                <line x1="12" y1="5" x2="12" y2="19"></line>
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+              </svg>
+              <span>Develop deeper knowledge in emerging technologies</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Personalized Tips Section -->
+      <div class="tips-section">
+        <div class="tips-header">
+          <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#3b82f6" stroke-width="2">
+            <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+            <path d="M2 17l10 5 10-5M2 12l10 5 10-5"></path>
+          </svg>
+          <h3>Personalized Tips to Boost Your Performance</h3>
+        </div>
+
+        <div class="tips-grid">
+          
+          <div class="tip-card">
+            <div class="tip-number">1</div>
+            <h4>Enhance Your Resume Impact</h4>
+            <p>Use the CAR method (Challenge-Action-Result) to describe your achievements. Replace vague statements with quantifiable results like "Increased efficiency by 40%" instead of "Improved processes."</p>
+          </div>
+
+          <div class="tip-card">
+            <div class="tip-number">2</div>
+            <h4>Master the STAR Technique</h4>
+            <p>Structure your interview answers using Situation, Task, Action, Result. This helps you deliver complete, compelling stories that showcase your problem-solving abilities.</p>
+          </div>
+
+          <div class="tip-card">
+            <div class="tip-number">3</div>
+            <h4>Practice Active Listening</h4>
+            <p>Take a moment to fully understand the question before answering. It's okay to pause and think. This shows thoughtfulness and helps you provide more relevant responses.</p>
+          </div>
+
+          <div class="tip-card">
+            <div class="tip-number">4</div>
+            <h4>Research the Company</h4>
+            <p>Spend 30 minutes researching the company's recent projects, culture, and challenges. Reference these insights in your answers to demonstrate genuine interest and initiative.</p>
+          </div>
+
+          <div class="tip-card">
+            <div class="tip-number">5</div>
+            <h4>Prepare Smart Questions</h4>
+            <p>Have 3-5 thoughtful questions ready about team dynamics, growth opportunities, and company challenges. This shows engagement and helps you evaluate if it's the right fit.</p>
+          </div>
+
+          <div class="tip-card">
+            <div class="tip-number">6</div>
+            <h4>Body Language Matters</h4>
+            <p>Maintain eye contact, sit upright, and use hand gestures naturally. In video interviews, position your camera at eye level and ensure good lighting to appear confident and professional.</p>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Action Buttons -->
+      <div class="scorecard-actions">
+        <button class="action-btn primary">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+            <polyline points="7 10 12 15 17 10"></polyline>
+            <line x1="12" y1="15" x2="12" y2="3"></line>
+          </svg>
+          Download Scorecard PDF
+        </button>
+        <button class="action-btn secondary">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polyline points="23 4 23 10 17 10"></polyline>
+            <path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"></path>
+          </svg>
+          Retake Assessment
+        </button>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+  <footer>
+  <div class="footer-container">
+    
+    <!-- Brand Section -->
+    <div class="footer-brand">
+      <img src="PrepAIre logo.png" alt="PrepAIre Logo" class="footer-logo">
+      <h3>Prep<span class="ai">AI</span>re</h3>
+      <p class="footer-tagline">Your AI Partner for Job Success</p>
+    </div>
+
+    <!-- Quick Links Section -->
+    <div class="footer-section">
+      <h4>Quick Links</h4>
+      <ul class="footer-links">
+        <li><a href="#how-it-works">How It Works</a></li>
+        <li><a href="#resume">Resume Analyzer</a></li>
+        <li><a href="#interview">Mock Interview</a></li>
+        <li><a href="#scorecard">Performance Scorecard</a></li>
+      </ul>
+    </div>
+
+    <!-- Contact Us Section -->
+    <div class="footer-section">
+      <h4>Contact Us</h4>
+      <div class="contact-info">
+        <div class="contact-item">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+            <polyline points="22,6 12,13 2,6"></polyline>
+          </svg>
+          <div>
+            <a href="mailto:ankeetamohanty06@gmail.com">ankeetamohanty06@gmail.com</a>
+            <a href="mailto:rachitadas228@gmail.com">rachitadas228@gmail.com</a>
+          </div>
+        </div>
+        <div class="contact-item">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+          </svg>
+          <div>
+            <a href="tel:+91 9827869350">+91 9827869350</a>
+            <a href="tel:+91 8984391077">+91 8984391077</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  <!-- Copyright Section -->
+  <div class="footer-bottom">
+    <p>© 2025 PrepAIre | Powered by Team TechDiamond</p>
+    <div class="footer-bottom-links">
+      <a href="#">Privacy Policy</a>
+      <span>•</span>
+      <a href="#">Terms of Service</a>
+      <span>•</span>
+      <a href="#">Cookie Policy</a>
+    </div>
+  </div>
+</footer>
+
+<!-- ⚙️ JS -->
+  <script src="script.js"></script>
+  <script src="auth/auth.js"></script>
+
+</body>
+</html>
